@@ -33,7 +33,7 @@ const MinimalistHero: React.FC = () => {
                 
                 <div className="space-y-2">
                   <p className="text-xl md:text-2xl text-gray-600">
-                    Research Associate - AI & Robotics
+                    Robotics AI Researcher & Engineer
                   </p>
                   <p className="text-lg md:text-xl text-gray-500">
                     Current affiliation: Carnegie Mellon University

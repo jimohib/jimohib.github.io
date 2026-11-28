@@ -3,30 +3,13 @@ import { Card, CardContent } from '@/components/ui/card';
 import { Calendar, Clock, ArrowRight } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { useIntersection } from '@/hooks/useIntersection';
+import { blogPosts, formatDate } from '@/data/blog';
 
 const MinimalistBlog: React.FC = () => {
   const sectionRef = useRef<HTMLElement>(null);
   const isVisible = useIntersection(sectionRef);
 
-  // Featured blog post
-  const featuredPost = {
-    id: 1,
-    title: "Building Culturally Sensitive Robots: Lessons from Social Robotics",
-    excerpt: "Exploring how cultural context shapes human-robot interactions and the importance of designing systems that respect diverse cultural norms and communication styles. In this post, I share insights from my research and discuss the challenges of creating robots that can adapt to different cultural contexts.",
-    date: "2025-04-15",
-    readTime: 8,
-    category: "AI Robotic Research",
-    slug: "culturally-sensitive-ai-social-robotics"
-  };
-
-  const formatDate = (dateString: string) => {
-    const date = new Date(dateString);
-    return date.toLocaleDateString('en-US', { 
-      year: 'numeric', 
-      month: 'long', 
-      day: 'numeric' 
-    });
-  };
+  const featuredPost = blogPosts[0];
 
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -53,7 +36,7 @@ const MinimalistBlog: React.FC = () => {
       <div className="container mx-auto px-4">
         {/* Header */}
         <motion.div className="text-center mb-12" variants={itemVariants}>
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">Latest from myBlog</h2>
+          <h2 className="text-3xl md:text-4xl font-bold mb-4">Latest from my Blog</h2>
           <div className="w-20 h-1 bg-[rgb(10,93,128)] mx-auto mb-6"></div>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
             Thoughts on AI research, robotics, and technology.

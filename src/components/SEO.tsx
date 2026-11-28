@@ -2,6 +2,8 @@
 import React from 'react';
 import { Helmet } from 'react-helmet-async';
 
+const SITE_URL = "https://jimohib.github.io";
+
 interface SEOProps {
   title?: string;
   description?: string;
@@ -16,7 +18,7 @@ const SEO: React.FC<SEOProps> = ({
   description = "AI Engineer, Roboticist, and Researcher at Carnegie Mellon University currently specializing in Human-Robot Interaction, Machine Learning, and Reinforcement Learning.",
   keywords = "AI Engineer, Robotics, Machine Learning, Reinforcement Learning, Carnegie Mellon, Human-Robot Interaction, Social Robotics, Python, Deep Learning",
   image = "/profile_pic.jpg",
-  url = "https://jimohib.github.io",
+  url = SITE_URL,
   type = "website"
 }) => {
   return (
@@ -29,7 +31,7 @@ const SEO: React.FC<SEOProps> = ({
       {/* Open Graph */}
       <meta property="og:title" content={title} />
       <meta property="og:description" content={description} />
-      <meta property="og:image" content={`${url}${image}`} />
+      <meta property="og:image" content={`${SITE_URL}${image}`} />
       <meta property="og:url" content={url} />
       <meta property="og:type" content={type} />
       
@@ -39,7 +41,7 @@ const SEO: React.FC<SEOProps> = ({
       <meta name="twitter:creator" content="@jhmohib" />
       <meta name="twitter:title" content={title} />
       <meta name="twitter:description" content={description} />
-      <meta name="twitter:image" content={`${url}${image}`} />
+      <meta name="twitter:image" content={`${SITE_URL}${image}`} />
       
       {/* Additional SEO */}
       <link rel="canonical" href={url} />
@@ -67,8 +69,8 @@ const SEO: React.FC<SEOProps> = ({
               "name": "Federal University of Technology Minna"
             }
           ],
-          "email": "ioj@andrew.cmu.edu",
-          "url": "https://jimohib.github.io",
+          "email": "ibjhmoh@gmail.com",
+          "url": SITE_URL,
           "sameAs": [
             "https://linkedin.com/in/jimohibrahim24",
             "https://github.com/jimohib",

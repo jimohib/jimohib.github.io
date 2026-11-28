@@ -1,64 +1,27 @@
-# Welcome to my website
+# jimohib.github.io
 
-**URL**: https://jimohib.github.io
+Personal website of Ibrahim Jimoh — https://jimohib.github.io
 
-## What technologies are used for this project?
+Built with Vite, React, TypeScript, Tailwind CSS and Framer Motion.
 
-This project is built with:
+## Develop
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How to deploy this project?
-
-### 1. Clone this repository to your local machine
-```sh
-git clone https://github.com/<your-username>/<repository-name>.git
-cd <repository-name>
-```
-
-### 2. Install all dependencies and build locally
-Make sure you have all packages installed locally:
 ```sh
 npm install
+npm run dev      # http://localhost:8080
+npm run lint
 ```
-(Ensure your Node.js version is updated. If your version is below 14.18, you should update Node.js)
 
-Build locally for production:
+Blog posts live in `src/data/blog.ts` (Markdown content).
+
+## Deploy
+
+GitHub Pages serves the `docs/` folder of the `main` branch.
+
 ```sh
-npm run build
+npm run build    # writes a fresh build to docs/ (old files are removed) plus docs/404.html
+npm run preview  # optional: check the build locally
+git add docs && git commit -m "Build site" && git push
 ```
-- This command generates a `dist` folder containing optimized, static files (HTML, CSS, JS) suitable for deployment.
 
-### 3. Test build locally
-
-To ensure the build is working:
-```sh
-npm install -g serve
-serve -s dist
-```
-- Open the local URL (as provided) in your browser
-- If everything works correctly, you're ready to deploy
-
-### 4. Deploy to GitHub pages via `docs/` folder
-
-Create a `docs` folder at the root of your repository and copy files from `dist` into `docs`:
-```sh
-cp -r dist/* docs/
-```
-Commit and Push:
-```sh
-git add docs
-git commit -m "Add production build to docs folder"
-git push
-```
-Configure GitHub pages:
-
-- Go to settings in your repository on GitHub.
-- Scroll down to Pages.
-- Select the main branch (or whichever your default branch is) under the Branch dropdown, then select the /docs folder.
-- Click save.
-- GitHub will now build and host your site from the `docs` folder. It may take a few minutes for the changes to effect.
+`docs/404.html` is a copy of `index.html`, so client-side routes such as `/blog` still load when opened directly.

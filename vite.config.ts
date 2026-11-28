@@ -27,21 +27,17 @@ export default defineConfig(({ mode }) => ({
         background_color: '#ffffff',
         display: 'standalone',
         icons: [
-          {
-            src: '/favicon.ico',
-            sizes: '64x64 32x32 24x24 16x16',
-            type: 'image/x-icon'
-          },
-          {
-            src: '/favicon.ico',
-            sizes: '192x192',
-            type: 'image/x-icon'
-          }
+          { src: '/icon-192.png', sizes: '192x192', type: 'image/png' },
+          { src: '/icon-512.png', sizes: '512x512', type: 'image/png' }
         ]
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,ico,png,svg,jpg,pdf}'], // Added jpg and pdf
-        maximumFileSizeToCacheInBytes: 5000000 // 5MB limit for CV file
+        // Precache only the app shell; photos and the CV are fetched on demand
+        globPatterns: ['**/*.{js,css,html,ico,svg}'],
+        // GitHub Pages serves 404.html for unknown paths, so let the SW fall back to the app
+        navigateFallback: '/index.html',
+        // ...but not for real files such as the CV PDF
+        navigateFallbackDenylist: [/\.[a-z0-9]+$/i]
       }
     })
   ],
@@ -51,11 +47,13 @@ export default defineConfig(({ mode }) => ({
     },
   },
   build: {
+    // GitHub Pages serves the docs/ folder
+    outDir: 'docs',
+    emptyOutDir: true,
     rollupOptions: {
       output: {
         manualChunks: {
           vendor: ['react', 'react-dom'],
-          ui: ['@radix-ui/react-dialog', '@radix-ui/react-tabs']
         }
       }
     }

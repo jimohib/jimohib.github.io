@@ -3,73 +3,7 @@ import { Card, CardContent } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
 import { Calendar, Clock, Search, ArrowLeft } from 'lucide-react';
 import { Link } from 'react-router-dom';
-
-interface BlogPost {
-  id: number;
-  title: string;
-  excerpt: string;
-  date: string;
-  readTime: number;
-  category: string;
-  slug: string;
-}
-
-const blogPosts: BlogPost[] = [
-  {
-    id: 1,
-    title: "Building Culturally Sensitive AI: Lessons from Social Robotics",
-    excerpt: "Exploring how cultural context shapes human-robot interactions and the importance of designing AI systems that respect diverse cultural norms and communication styles.",
-    date: "2024-12-15",
-    readTime: 8,
-    category: "AI Research",
-    slug: "culturally-sensitive-ai-social-robotics"
-  },
-  {
-    id: 2,
-    title: "The Future of Human-Robot Interaction in Africa",
-    excerpt: "Discussing the unique opportunities and challenges for implementing social robotics in African contexts, with insights from ongoing research projects.",
-    date: "2024-11-28",
-    readTime: 6,
-    category: "Robotics",
-    slug: "future-hri-africa"
-  },
-  {
-    id: 3,
-    title: "From Carnegie Mellon to Global Impact: My AI Journey",
-    excerpt: "Reflections on my academic journey, research experiences, and how education shapes our approach to solving global challenges through technology.",
-    date: "2024-11-10",
-    readTime: 5,
-    category: "Personal",
-    slug: "cmu-ai-journey"
-  },
-  {
-    id: 4,
-    title: "Understanding Behavior Trees in Social Robotics",
-    excerpt: "A technical deep-dive into how behavior trees can be used to create more natural and contextually appropriate robot behaviors in social settings.",
-    date: "2024-10-22",
-    readTime: 10,
-    category: "Technical",
-    slug: "behavior-trees-social-robotics"
-  },
-  {
-    id: 5,
-    title: "Cross-Cultural Communication in AI Systems",
-    excerpt: "How different cultures express emotions, intentions, and social cues differently, and why AI systems need to account for these variations.",
-    date: "2024-10-08",
-    readTime: 7,
-    category: "AI Research",
-    slug: "cross-cultural-communication-ai"
-  },
-  {
-    id: 6,
-    title: "Machine Learning Approaches to Cultural Adaptation",
-    excerpt: "Exploring various ML techniques for helping robots adapt their behavior to different cultural contexts and communication styles.",
-    date: "2024-09-25",
-    readTime: 9,
-    category: "Technical",
-    slug: "ml-cultural-adaptation"
-  }
-];
+import { blogPosts, formatDate } from '@/data/blog';
 
 const BlogPage: React.FC = () => {
   const [searchTerm, setSearchTerm] = useState('');
@@ -79,15 +13,6 @@ const BlogPage: React.FC = () => {
     post.excerpt.toLowerCase().includes(searchTerm.toLowerCase()) ||
     post.category.toLowerCase().includes(searchTerm.toLowerCase())
   );
-
-  const formatDate = (dateString: string) => {
-    const date = new Date(dateString);
-    return date.toLocaleDateString('en-US', { 
-      year: 'numeric', 
-      month: 'long', 
-      day: 'numeric' 
-    });
-  };
 
   return (
     <div className="min-h-screen bg-gray-50">
@@ -133,7 +58,7 @@ const BlogPage: React.FC = () => {
         {filteredPosts.length > 0 ? (
           <div className="space-y-6 max-w-4xl mx-auto">
             {filteredPosts.map((post) => (
-              <Card key={post.id} className="bg-white border border-gray-200 hover:shadow-md transition-shadow duration-300">
+              <Card key={post.slug} className="bg-white border border-gray-200 hover:shadow-md transition-shadow duration-300">
                 <CardContent className="p-6">
                   <div className="space-y-4">
                     {/* Meta */}

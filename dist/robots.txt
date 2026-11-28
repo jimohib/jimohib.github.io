@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://jimohib.github.io/sitemap.xml

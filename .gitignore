@@ -2,3 +2,6 @@ node_modules
 .env
 .env.local
 .env.production
+
+# Build output goes straight to docs/ (served by GitHub Pages); dist/ is not used
+dist/

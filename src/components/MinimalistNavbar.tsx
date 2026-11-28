@@ -22,7 +22,6 @@ const MinimalistNavbar: React.FC = () => {
     { label: 'Publications', id: 'publications' },
     { label: 'Awards', id: 'awards' },
     { label: 'Blog', id: 'blog' },
-    { label: 'Contact', id: 'contact' },
   ];
 
   const scrollToSection = (id: string) => {

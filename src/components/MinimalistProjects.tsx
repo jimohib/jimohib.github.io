@@ -107,7 +107,7 @@ const MinimalistProjects: React.FC = () => {
             <Button 
               variant="outline" 
               className="border-[rgb(10,93,128)] text-[rgb(10,93,128)] hover:bg-[rgb(10,93,128)] hover:text-white"
-              onClick={() => window.open('https://github.com/jimohib', '_blank')}
+              onClick={() => window.open('https://github.com/jimohib', '_blank', 'noopener,noreferrer')}
             >
               <Github className="mr-2 h-4 w-4" />
               View more Projects on GitHub

@@ -18,6 +18,10 @@ export default defineConfig(({ mode }) => ({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
+      // Ships a service worker that clears caches and unregisters itself, removing the
+      // old offline cache from returning visitors so updates show on first load.
+      // Keep this until old visitors have cycled through, then the plugin can be removed.
+      selfDestroying: true,
       includeAssets: ['favicon.ico', 'apple-touch-icon.png'],
       manifest: {
         name: 'Ibrahim Jimoh - Portfolio',
@@ -30,14 +34,6 @@ export default defineConfig(({ mode }) => ({
           { src: '/icon-192.png', sizes: '192x192', type: 'image/png' },
           { src: '/icon-512.png', sizes: '512x512', type: 'image/png' }
         ]
-      },
-      workbox: {
-        // Precache only the app shell; photos and the CV are fetched on demand
-        globPatterns: ['**/*.{js,css,html,ico,svg}'],
-        // GitHub Pages serves 404.html for unknown paths, so let the SW fall back to the app
-        navigateFallback: '/index.html',
-        // ...but not for real files such as the CV PDF
-        navigateFallbackDenylist: [/\.[a-z0-9]+$/i]
       }
     })
   ],

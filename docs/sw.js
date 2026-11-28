@@ -1,1 +1,25 @@
-if(!self.define){let e,s={};const i=(i,n)=>(i=new URL(i+".js",n).href,s[i]||new Promise(s=>{if("document"in self){const e=document.createElement("script");e.src=i,e.onload=s,document.head.appendChild(e)}else e=i,importScripts(i),s()}).then(()=>{let e=s[i];if(!e)throw new Error(`Module ${i} didn’t register its module`);return e}));self.define=(n,r)=>{const l=e||("document"in self?document.currentScript.src:"")||location.href;if(s[l])return;let o={};const t=e=>i(e,l),u={module:{uri:l},exports:o,require:t};s[l]=Promise.all(n.map(e=>u[e]||t(e))).then(e=>(r(...e),o))}}define(["./workbox-5ffe50d4"],function(e){"use strict";self.skipWaiting(),e.clientsClaim(),e.precacheAndRoute([{url:"assets/arrow-left-4Pv3ZYa3.js",revision:null},{url:"assets/Blog-B3M4i-1K.js",revision:null},{url:"assets/blog-BO8eRLna.js",revision:null},{url:"assets/BlogPosts-Q5VpIysx.js",revision:null},{url:"assets/card-Kkezn8-N.js",revision:null},{url:"assets/index-Cvn7YdpY.css",revision:null},{url:"assets/index-DfN0XnaE.js",revision:null},{url:"assets/Index-gtaUoLqr.js",revision:null},{url:"assets/NotFound-Dzyt3WDy.js",revision:null},{url:"assets/vendor-K6u_iPyJ.js",revision:null},{url:"favicon.ico",revision:"96b6131e5afa181bbf393186d69e2059"},{url:"index.html",revision:"6901d1ac9d9cb0ccd31e46fc327dbd4d"},{url:"placeholder.svg",revision:"35707bd9960ba5281c72af927b79291f"},{url:"registerSW.js",revision:"1872c500de691dce40960bb85481de07"},{url:"apple-touch-icon.png",revision:"df257feef718a536e8ecf1833e270f6d"},{url:"favicon.ico",revision:"96b6131e5afa181bbf393186d69e2059"},{url:"icon-192.png",revision:"49067977322f8a97c8587a1ea97e3bec"},{url:"icon-512.png",revision:"ab64be824fb67c872adfdd2c95cf3039"},{url:"manifest.webmanifest",revision:"c657fb0684575c7eeea36a0f28702559"}],{}),e.cleanupOutdatedCaches(),e.registerRoute(new e.NavigationRoute(e.createHandlerBoundToURL("/index.html"),{denylist:[/\.[a-z0-9]+$/i]}))});
+
+self.addEventListener('install', (e) => {
+  self.skipWaiting();
+});
+self.addEventListener('activate', (e) => {
+  self.registration.unregister()
+    .then(() => self.clients.matchAll())
+    .then((clients) => {
+      clients.forEach((client) => {
+        if (client instanceof WindowClient)
+          client.navigate(client.url);
+      });
+      return Promise.resolve();
+    })
+    .then(() => {
+      self.caches.keys().then((cacheNames) => {
+        Promise.all(
+          cacheNames.map((cacheName) => {
+            return self.caches.delete(cacheName);
+          }),
+        );
+      })
+    });
+});
+    

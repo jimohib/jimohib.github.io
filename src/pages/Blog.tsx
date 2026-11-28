@@ -5,7 +5,7 @@ import BlogPage from "@/components/BlogPage";
 const Blog: React.FC = () => {
   return (
     <>
-      <SEO title="Blog" />
+      <SEO title="Blog - Ibrahim Jimoh" description="Thoughts on AI research, robotics, and technology." path="/blog" />
       <BlogPage />
     </>
   );

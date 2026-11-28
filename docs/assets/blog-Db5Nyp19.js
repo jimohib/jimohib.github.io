@@ -1,34 +1,34 @@
-import{j as e,H as y}from"./index-DfN0XnaE.js";import{r as s}from"./vendor-K6u_iPyJ.js";const c="https://jimohib.github.io",A=({title:t="Ibrahim Jimoh - AI Engineer and Robotics Researcher",description:n="AI Engineer, Roboticist, and Researcher at Carnegie Mellon University currently specializing in Human-Robot Interaction, Machine Learning, and Reinforcement Learning.",keywords:i="AI Engineer, Robotics, Machine Learning, Reinforcement Learning, Carnegie Mellon, Human-Robot Interaction, Social Robotics, Python, Deep Learning",image:o="/profile_pic.jpg",url:r=c,type:a="website"})=>e.jsxs(y,{children:[e.jsx("title",{children:t}),e.jsx("meta",{name:"description",content:n}),e.jsx("meta",{name:"keywords",content:i}),e.jsx("meta",{name:"author",content:"Ibrahim Jimoh"}),e.jsx("meta",{property:"og:title",content:t}),e.jsx("meta",{property:"og:description",content:n}),e.jsx("meta",{property:"og:image",content:`${c}${o}`}),e.jsx("meta",{property:"og:url",content:r}),e.jsx("meta",{property:"og:type",content:a}),e.jsx("meta",{name:"twitter:card",content:"summary_large_image"}),e.jsx("meta",{name:"twitter:site",content:"@jhmohib"}),e.jsx("meta",{name:"twitter:creator",content:"@jhmohib"}),e.jsx("meta",{name:"twitter:title",content:t}),e.jsx("meta",{name:"twitter:description",content:n}),e.jsx("meta",{name:"twitter:image",content:`${c}${o}`}),e.jsx("link",{rel:"canonical",href:r}),e.jsx("meta",{name:"robots",content:"index, follow"}),e.jsx("meta",{name:"googlebot",content:"index, follow"}),e.jsx("script",{type:"application/ld+json",children:JSON.stringify({"@context":"https://schema.org","@type":"Person",name:"Ibrahim Jimoh",jobTitle:"AI Engineer and Robotics Researcher",affiliation:{"@type":"Organization",name:"Carnegie Mellon University"},alumniOf:[{"@type":"Organization",name:"Carnegie Mellon University"},{"@type":"Organization",name:"Federal University of Technology Minna"}],email:"ibjhmoh@gmail.com",url:c,sameAs:["https://linkedin.com/in/jimohibrahim24","https://github.com/jimohib","https://twitter.com/jhmohib"],knowsAbout:["Artificial Intelligence","Robotics","Machine Learning","Human-Robot Interaction","Deep Learning","Computer Vision","Reinforcement Learning"]})})]});/**
+import{j as i,H as y}from"./index-DP81Y60E.js";import{r as s}from"./vendor-K6u_iPyJ.js";const l="https://jimohib.github.io",A=({title:e="Ibrahim Jimoh - AI & Robotics",description:t="AI Engineering graduate from Carnegie Mellon University and Research Associate specializing in Human-Robot Interaction, Machine Learning, and Culturally Sensitive Robotics. Explore my research and projects.",image:n="/profile_pic.jpg",path:o="/",type:r="website"})=>{const a=`${l}${o}`,c=`${l}${n}`;return i.jsxs(y,{children:[i.jsx("title",{children:e}),i.jsx("meta",{name:"description",content:t}),i.jsx("link",{rel:"canonical",href:a}),i.jsx("meta",{property:"og:title",content:e}),i.jsx("meta",{property:"og:description",content:t}),i.jsx("meta",{property:"og:url",content:a}),i.jsx("meta",{property:"og:type",content:r}),i.jsx("meta",{property:"og:image",content:c}),i.jsx("meta",{name:"twitter:card",content:"summary_large_image"}),i.jsx("meta",{name:"twitter:site",content:"@jhmohib"}),i.jsx("meta",{name:"twitter:title",content:e}),i.jsx("meta",{name:"twitter:description",content:t}),i.jsx("meta",{name:"twitter:image",content:c})]})};/**
  * @license lucide-react v0.462.0 - ISC
  *
  * This source code is licensed under the ISC license.
  * See the LICENSE file in the root directory of this source tree.
- */const f=t=>t.replace(/([a-z0-9])([A-Z])/g,"$1-$2").toLowerCase(),l=(...t)=>t.filter((n,i,o)=>!!n&&n.trim()!==""&&o.indexOf(n)===i).join(" ").trim();/**
+ */const f=e=>e.replace(/([a-z0-9])([A-Z])/g,"$1-$2").toLowerCase(),u=(...e)=>e.filter((t,n,o)=>!!t&&t.trim()!==""&&o.indexOf(t)===n).join(" ").trim();/**
  * @license lucide-react v0.462.0 - ISC
  *
  * This source code is licensed under the ISC license.
  * See the LICENSE file in the root directory of this source tree.
- */var b={xmlns:"http://www.w3.org/2000/svg",width:24,height:24,viewBox:"0 0 24 24",fill:"none",stroke:"currentColor",strokeWidth:2,strokeLinecap:"round",strokeLinejoin:"round"};/**
+ */var v={xmlns:"http://www.w3.org/2000/svg",width:24,height:24,viewBox:"0 0 24 24",fill:"none",stroke:"currentColor",strokeWidth:2,strokeLinecap:"round",strokeLinejoin:"round"};/**
  * @license lucide-react v0.462.0 - ISC
  *
  * This source code is licensed under the ISC license.
  * See the LICENSE file in the root directory of this source tree.
- */const v=s.forwardRef(({color:t="currentColor",size:n=24,strokeWidth:i=2,absoluteStrokeWidth:o,className:r="",children:a,iconNode:m,...h},d)=>s.createElement("svg",{ref:d,...b,width:n,height:n,stroke:t,strokeWidth:o?Number(i)*24/Number(n):i,className:l("lucide",r),...h},[...m.map(([g,p])=>s.createElement(g,p)),...Array.isArray(a)?a:[a]]));/**
+ */const b=s.forwardRef(({color:e="currentColor",size:t=24,strokeWidth:n=2,absoluteStrokeWidth:o,className:r="",children:a,iconNode:c,...h},d)=>s.createElement("svg",{ref:d,...v,width:t,height:t,stroke:e,strokeWidth:o?Number(n)*24/Number(t):n,className:u("lucide",r),...h},[...c.map(([g,p])=>s.createElement(g,p)),...Array.isArray(a)?a:[a]]));/**
  * @license lucide-react v0.462.0 - ISC
  *
  * This source code is licensed under the ISC license.
  * See the LICENSE file in the root directory of this source tree.
- */const u=(t,n)=>{const i=s.forwardRef(({className:o,...r},a)=>s.createElement(v,{ref:a,iconNode:n,className:l(`lucide-${f(t)}`,o),...r}));return i.displayName=`${t}`,i};/**
+ */const m=(e,t)=>{const n=s.forwardRef(({className:o,...r},a)=>s.createElement(b,{ref:a,iconNode:t,className:u(`lucide-${f(e)}`,o),...r}));return n.displayName=`${e}`,n};/**
  * @license lucide-react v0.462.0 - ISC
  *
  * This source code is licensed under the ISC license.
  * See the LICENSE file in the root directory of this source tree.
- */const j=u("Calendar",[["path",{d:"M8 2v4",key:"1cmpym"}],["path",{d:"M16 2v4",key:"4m81vk"}],["rect",{width:"18",height:"18",x:"3",y:"4",rx:"2",key:"1hopcy"}],["path",{d:"M3 10h18",key:"8toen8"}]]);/**
+ */const k=m("Calendar",[["path",{d:"M8 2v4",key:"1cmpym"}],["path",{d:"M16 2v4",key:"4m81vk"}],["rect",{width:"18",height:"18",x:"3",y:"4",rx:"2",key:"1hopcy"}],["path",{d:"M3 10h18",key:"8toen8"}]]);/**
  * @license lucide-react v0.462.0 - ISC
  *
  * This source code is licensed under the ISC license.
  * See the LICENSE file in the root directory of this source tree.
- */const k=u("Clock",[["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}],["polyline",{points:"12 6 12 12 16 14",key:"68esgv"}]]),w=[{title:"Building Culturally Sensitive Robots: Lessons from Social Robotics",excerpt:"Exploring how cultural context shapes human-robot interactions and the importance of designing systems that respect diverse cultural norms and communication styles. In this post, I share insights from my research and discuss the challenges of creating robots that can adapt to different cultural contexts.",date:"2025-04-15",readTime:8,category:"AI Robotic Research",slug:"culturally-sensitive-ai-social-robotics",author:"Ibrahim",content:`
+ */const C=m("Clock",[["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}],["polyline",{points:"12 6 12 12 16 14",key:"68esgv"}]]),w=[{title:"Building Culturally Sensitive Robots: Lessons from Social Robotics",excerpt:"Exploring how cultural context shapes human-robot interactions and the importance of designing systems that respect diverse cultural norms and communication styles. In this post, I share insights from my research and discuss the challenges of creating robots that can adapt to different cultural contexts.",date:"2025-04-15",readTime:8,category:"AI Robotic Research",slug:"culturally-sensitive-ai-social-robotics",author:"Ibrahim",content:`
 When I first started working on social robotics at Carnegie Mellon's Human-Robot Interaction Lab, I quickly realized that creating truly effective AI systems requires more than just advanced algorithms and sophisticated hardware. The missing piece that often determines success or failure is cultural sensitivity.
 
 ## The Challenge of Cross-Cultural AI
@@ -99,4 +99,4 @@ The future of human-robot interaction in Africa is filled with potential, but it
 ---
 
 *This work is part of my ongoing research at Carnegie Mellon University's Human-Robot Interaction Lab, focusing on developing more inclusive and culturally adaptive AI systems.*
-`}],R=t=>w.find(n=>n.slug===t),C=t=>new Date(t).toLocaleDateString("en-US",{year:"numeric",month:"long",day:"numeric"});export{j as C,A as S,k as a,w as b,u as c,C as f,R as g};
+`}],j=e=>w.find(t=>t.slug===e),R=e=>new Date(e).toLocaleDateString("en-US",{year:"numeric",month:"long",day:"numeric"});export{k as C,A as S,C as a,w as b,m as c,R as f,j as g};

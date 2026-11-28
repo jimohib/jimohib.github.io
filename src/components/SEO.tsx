@@ -7,86 +7,43 @@ const SITE_URL = "https://jimohib.github.io";
 interface SEOProps {
   title?: string;
   description?: string;
-  keywords?: string;
   image?: string;
-  url?: string;
+  path?: string;
   type?: string;
 }
 
+// Defaults are the homepage tags, which are also written into index.html so they
+// are visible without JavaScript. Keep the two in sync. The Person structured data
+// lives only in index.html.
 const SEO: React.FC<SEOProps> = ({
-  title = "Ibrahim Jimoh - AI Engineer and Robotics Researcher",
-  description = "AI Engineer, Roboticist, and Researcher at Carnegie Mellon University currently specializing in Human-Robot Interaction, Machine Learning, and Reinforcement Learning.",
-  keywords = "AI Engineer, Robotics, Machine Learning, Reinforcement Learning, Carnegie Mellon, Human-Robot Interaction, Social Robotics, Python, Deep Learning",
+  title = "Ibrahim Jimoh - AI & Robotics",
+  description = "AI Engineering graduate from Carnegie Mellon University and Research Associate specializing in Human-Robot Interaction, Machine Learning, and Culturally Sensitive Robotics. Explore my research and projects.",
   image = "/profile_pic.jpg",
-  url = SITE_URL,
+  path = "/",
   type = "website"
 }) => {
+  const url = `${SITE_URL}${path}`;
+  const imageUrl = `${SITE_URL}${image}`;
+
   return (
     <Helmet>
       <title>{title}</title>
       <meta name="description" content={description} />
-      <meta name="keywords" content={keywords} />
-      <meta name="author" content="Ibrahim Jimoh" />
-      
+      <link rel="canonical" href={url} />
+
       {/* Open Graph */}
       <meta property="og:title" content={title} />
       <meta property="og:description" content={description} />
-      <meta property="og:image" content={`${SITE_URL}${image}`} />
       <meta property="og:url" content={url} />
       <meta property="og:type" content={type} />
-      
+      <meta property="og:image" content={imageUrl} />
+
       {/* Twitter Card */}
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:site" content="@jhmohib" />
-      <meta name="twitter:creator" content="@jhmohib" />
       <meta name="twitter:title" content={title} />
       <meta name="twitter:description" content={description} />
-      <meta name="twitter:image" content={`${SITE_URL}${image}`} />
-      
-      {/* Additional SEO */}
-      <link rel="canonical" href={url} />
-      <meta name="robots" content="index, follow" />
-      <meta name="googlebot" content="index, follow" />
-      
-      {/* Structured Data for Rich Snippets */}
-      <script type="application/ld+json">
-        {JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "Person",
-          "name": "Ibrahim Jimoh",
-          "jobTitle": "AI Engineer and Robotics Researcher",
-          "affiliation": {
-            "@type": "Organization", 
-            "name": "Carnegie Mellon University"
-          },
-          "alumniOf": [
-            {
-              "@type": "Organization",
-              "name": "Carnegie Mellon University"
-            },
-            {
-              "@type": "Organization", 
-              "name": "Federal University of Technology Minna"
-            }
-          ],
-          "email": "ibjhmoh@gmail.com",
-          "url": SITE_URL,
-          "sameAs": [
-            "https://linkedin.com/in/jimohibrahim24",
-            "https://github.com/jimohib",
-            "https://twitter.com/jhmohib"
-          ],
-          "knowsAbout": [
-            "Artificial Intelligence",
-            "Robotics", 
-            "Machine Learning",
-            "Human-Robot Interaction",
-            "Deep Learning",
-            "Computer Vision",
-            "Reinforcement Learning"
-          ]
-        })}
-      </script>
+      <meta name="twitter:image" content={imageUrl} />
     </Helmet>
   );
 };

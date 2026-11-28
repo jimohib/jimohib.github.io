@@ -4,20 +4,60 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ibrahim Jimoh</title>
     <link rel="icon" href="/favicon.ico" type="image/x-icon" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <meta name="description" content="Ibrahim Jimoh's portfolio website" />
     <meta name="author" content="Ibrahim Jimoh" />
 
-    <meta property="og:title" content="Ibrahim Jimoh - AI & Robotics" />
-    <meta property="og:description" content="Ibrahim Jimoh's portfolio website" />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://jimohib.github.io/profile_pic.jpg" />
+    <!--
+      Homepage tags, served as plain HTML so link previews (LinkedIn, X, Slack)
+      and crawlers see them without running JavaScript. Keep in sync with the
+      defaults in src/components/SEO.tsx. data-rh lets react-helmet-async replace
+      these on other pages instead of adding duplicates.
+    -->
+    <title>Ibrahim Jimoh - AI &amp; Robotics</title>
+    <meta data-rh="true" name="description" content="AI Engineering graduate from Carnegie Mellon University and Research Associate specializing in Human-Robot Interaction, Machine Learning, and Culturally Sensitive Robotics. Explore my research and projects." />
+    <link data-rh="true" rel="canonical" href="https://jimohib.github.io/" />
+    <meta data-rh="true" property="og:title" content="Ibrahim Jimoh - AI &amp; Robotics" />
+    <meta data-rh="true" property="og:description" content="AI Engineering graduate from Carnegie Mellon University and Research Associate specializing in Human-Robot Interaction, Machine Learning, and Culturally Sensitive Robotics. Explore my research and projects." />
+    <meta data-rh="true" property="og:url" content="https://jimohib.github.io/" />
+    <meta data-rh="true" property="og:type" content="website" />
+    <meta data-rh="true" property="og:image" content="https://jimohib.github.io/profile_pic.jpg" />
+    <meta data-rh="true" name="twitter:card" content="summary_large_image" />
+    <meta data-rh="true" name="twitter:site" content="@jhmohib" />
+    <meta data-rh="true" name="twitter:title" content="Ibrahim Jimoh - AI &amp; Robotics" />
+    <meta data-rh="true" name="twitter:description" content="AI Engineering graduate from Carnegie Mellon University and Research Associate specializing in Human-Robot Interaction, Machine Learning, and Culturally Sensitive Robotics. Explore my research and projects." />
+    <meta data-rh="true" name="twitter:image" content="https://jimohib.github.io/profile_pic.jpg" />
 
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:site" content="@jhmohib" />
-    <meta name="twitter:image" content="https://jimohib.github.io/profile_pic.jpg" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Ibrahim Jimoh",
+        "jobTitle": "Robotics AI Researcher & Engineer",
+        "image": "https://jimohib.github.io/profile_pic.jpg",
+        "affiliation": { "@type": "Organization", "name": "Carnegie Mellon University" },
+        "alumniOf": [
+          { "@type": "CollegeOrUniversity", "name": "Carnegie Mellon University" },
+          { "@type": "CollegeOrUniversity", "name": "Federal University of Technology Minna" }
+        ],
+        "email": "mailto:ibjhmoh@gmail.com",
+        "url": "https://jimohib.github.io/",
+        "sameAs": [
+          "https://linkedin.com/in/jimohibrahim24",
+          "https://github.com/jimohib",
+          "https://twitter.com/jhmohib"
+        ],
+        "knowsAbout": [
+          "Artificial Intelligence",
+          "Robotics",
+          "Machine Learning",
+          "Human-Robot Interaction",
+          "Deep Learning",
+          "Computer Vision",
+          "Reinforcement Learning"
+        ]
+      }
+    </script>
   </head>
 
   <body>

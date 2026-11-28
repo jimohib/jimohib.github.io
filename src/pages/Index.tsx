@@ -14,13 +14,7 @@ import MinimalistFooter from '@/components/MinimalistFooter';
 const Index = () => {
   return (
     <>
-      {/* SEO Meta Tags */}
-      <SEO 
-        title="Ibrahim Jimoh - AI & Robotics"
-        description="AI Engineering graduate from Carnegie Mellon University and Research Associate specializing in Human-Robot Interaction, Machine Learning, and Culturally Sensitive Robotics. Explore my research and projects."
-        keywords="Ibrahim Jimoh, AI Engineer, Robotics, Carnegie Mellon University, Machine Learning, Human-Robot Interaction, Deep Learning, Computer Vision, Research"
-        url="https://jimohib.github.io"
-      />
+      <SEO />
       
       <div className="min-h-screen flex flex-col">
         <MinimalistNavbar />
